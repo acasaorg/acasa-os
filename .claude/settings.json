@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Bash(sudo *)",
+      "Bash(mkfs*)",
+      "Bash(wipefs *)",
+      "Bash(sfdisk *)",
+      "Bash(parted *)",
+      "Bash(dd *)",
+      "Bash(btrfs device *)",
+      "Bash(btrfs balance *)",
+      "Bash(mount *)"
+    ]
+  }
+}
